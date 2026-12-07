@@ -12,6 +12,7 @@ and flat tyre routine. The winner is written to entry.txt.
 import os
 
 CANDIDATES = [
+    "Sorry I'm late — my alarm clock updated itself overnight and now believes we live in another timezone.",
     "Sorry I'm late — my bus stopped for a duck, it got on, "
     "refused to pay, sat down, and nobody wanted to argue.",
     "Sorry I'm late — my bus driver stopped for a duck, the duck "
@@ -38,6 +39,7 @@ DETAIL = ("duck", "freezer", "peas", "tuba", "keys", "wedding",
           "lift", "bus", "toddler", "cat")
 # The twist: escalation or an unexpected turn, not a pun on "late".
 TWIST = ("refused to pay", "again", "twice", "in that exact order",
+         "nobody wanted to argue",
          "chose that moment", "had to finish", "mistook me",
          "from yesterday", "is a rumour", "we all just waited",
          "nobody wanted", "looked pleased", "scales", "sat down")
